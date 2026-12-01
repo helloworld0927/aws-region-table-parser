@@ -12,18 +12,18 @@ This project is intended to provide a [human readable MARKDOWN](https://github.c
 | [us-east-1](./data/region_info/us-east-1.json) | US East (N. Virginia) | 201 |
 | [us-west-2](./data/region_info/us-west-2.json) | US West (Oregon) | 196 |
 | [eu-central-1](./data/region_info/eu-central-1.json) | Europe (Frankfurt) | 194 |
-| [ap-southeast-2](./data/region_info/ap-southeast-2.json) | Asia Pacific (Sydney) | 193 |
 | [ap-northeast-1](./data/region_info/ap-northeast-1.json) | Asia Pacific (Tokyo) | 193 |
-| [eu-west-2](./data/region_info/eu-west-2.json) | Europe (London) | 192 |
+| [ap-southeast-2](./data/region_info/ap-southeast-2.json) | Asia Pacific (Sydney) | 193 |
 | [ap-southeast-1](./data/region_info/ap-southeast-1.json) | Asia Pacific (Singapore) | 192 |
+| [eu-west-2](./data/region_info/eu-west-2.json) | Europe (London) | 192 |
 | [eu-west-1](./data/region_info/eu-west-1.json) | Europe (Ireland) | 192 |
 | [us-east-2](./data/region_info/us-east-2.json) | US East (Ohio) | 189 |
 | [ca-central-1](./data/region_info/ca-central-1.json) | Canada (Central) | 188 |
 | [ap-northeast-2](./data/region_info/ap-northeast-2.json) | Asia Pacific (Seoul) | 185 |
 | [ap-south-1](./data/region_info/ap-south-1.json) | Asia Pacific (Mumbai) | 184 |
 | [eu-west-3](./data/region_info/eu-west-3.json) | Europe (Paris) | 174 |
-| [eu-north-1](./data/region_info/eu-north-1.json) | Europe (Stockholm) | 172 |
 | [sa-east-1](./data/region_info/sa-east-1.json) | South America (São Paulo) | 172 |
+| [eu-north-1](./data/region_info/eu-north-1.json) | Europe (Stockholm) | 172 |
 | [us-gov-west-1](./data/region_info/us-gov-west-1.json) | AWS GovCloud (US-West) | 164 |
 | [us-west-1](./data/region_info/us-west-1.json) | US West (N. California) | 162 |
 | [af-south-1](./data/region_info/af-south-1.json) | Africa (Cape Town) | 158 |
@@ -50,7 +50,7 @@ This project is intended to provide a [human readable MARKDOWN](https://github.c
 
 ### Number of Supported Services Per Region
 
-<img src='https://quickchart.io/chart/render/zf-6de56ddb-12e7-4ff8-b752-81797e8daa92'>
+<img src='https://quickchart.io/chart/render/zf-ac7b7d7a-2dd2-40ac-974c-042b72be82eb'>
 
 # Region and Service Table # 
 | Service | af-south-1 | ap-east-1 | ap-east-2 | ap-northeast-1 | ap-northeast-2 | ap-northeast-3 | ap-south-1 | ap-south-2 | ap-southeast-1 | ap-southeast-2 | ap-southeast-3 | ap-southeast-4 | ap-southeast-5 | ap-southeast-6 | ap-southeast-7 | ca-central-1 | ca-west-1 | eu-central-1 | eu-central-2 | eu-north-1 | eu-south-1 | eu-south-2 | eu-west-1 | eu-west-2 | eu-west-3 | eusc-de-east-1 | il-central-1 | me-central-1 | me-south-1 | mx-central-1 | sa-east-1 | us-east-1 | us-east-2 | us-gov-east-1 | us-gov-west-1 | us-west-1 | us-west-2 |
