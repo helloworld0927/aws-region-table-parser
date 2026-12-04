@@ -5064,7 +5064,7 @@
     ]
   },
   "us-east-1": {
-    "count": 202,
+    "count": 203,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -5211,6 +5211,7 @@
       "Security Hub",
       "Security Hub CSPM",
       "Service Quotas",
+      "Web Answer on Amazon Bedrock AgentCore",
       "Amazon Braket",
       "Amazon Chime SDK",
       "Amazon Comprehend",
