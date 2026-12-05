@@ -444,7 +444,7 @@
     ]
   },
   "ap-northeast-1": {
-    "count": 193,
+    "count": 194,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -575,6 +575,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -642,7 +643,7 @@
     ]
   },
   "ap-northeast-2": {
-    "count": 185,
+    "count": 186,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -769,6 +770,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -832,7 +834,7 @@
     ]
   },
   "ap-northeast-3": {
-    "count": 152,
+    "count": 153,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -954,6 +956,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -989,7 +992,7 @@
     ]
   },
   "ap-south-1": {
-    "count": 184,
+    "count": 185,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -1116,6 +1119,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -1327,7 +1331,7 @@
     ]
   },
   "ap-southeast-1": {
-    "count": 192,
+    "count": 193,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -1457,6 +1461,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -1524,7 +1529,7 @@
     ]
   },
   "ap-southeast-2": {
-    "count": 193,
+    "count": 194,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -1655,6 +1660,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -2442,7 +2448,7 @@
     ]
   },
   "ca-central-1": {
-    "count": 188,
+    "count": 189,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -2573,6 +2579,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -2773,7 +2780,7 @@
     ]
   },
   "eu-central-1": {
-    "count": 194,
+    "count": 195,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -2904,6 +2911,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -3120,7 +3128,7 @@
     ]
   },
   "eu-north-1": {
-    "count": 172,
+    "count": 173,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -3246,6 +3254,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -3614,7 +3623,7 @@
     ]
   },
   "eu-west-1": {
-    "count": 193,
+    "count": 194,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -3744,6 +3753,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -3812,7 +3822,7 @@
     ]
   },
   "eu-west-2": {
-    "count": 192,
+    "count": 193,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -3944,6 +3954,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -4009,7 +4020,7 @@
     ]
   },
   "eu-west-3": {
-    "count": 174,
+    "count": 175,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -4136,6 +4147,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -4887,7 +4899,7 @@
     ]
   },
   "sa-east-1": {
-    "count": 172,
+    "count": 173,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -5013,6 +5025,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -5064,7 +5077,7 @@
     ]
   },
   "us-east-1": {
-    "count": 203,
+    "count": 204,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -5198,6 +5211,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -5272,7 +5286,7 @@
     ]
   },
   "us-east-2": {
-    "count": 189,
+    "count": 190,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -5401,6 +5415,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -5790,7 +5805,7 @@
     ]
   },
   "us-west-1": {
-    "count": 162,
+    "count": 163,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -5911,6 +5926,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
@@ -5957,7 +5973,7 @@
     ]
   },
   "us-west-2": {
-    "count": 197,
+    "count": 198,
     "serviceNames": [
       "AD Connector",
       "Amazon API Gateway",
@@ -6090,6 +6106,7 @@
       "AWS Storage Gateway",
       "AWS Sustainability",
       "AWS Systems Manager",
+      "AWS Systems Manager Cloud Extensions",
       "AWS Transfer Family",
       "AWS Transit Gateway",
       "AWS VPN",
