@@ -1,5 +1,5 @@
 {
-  "count": 113,
+  "count": 115,
   "serviceNames": [
     "AD Connector",
     "Amazon API Gateway",
@@ -89,6 +89,7 @@
     "AWS Private Certificate Authority",
     "AWS PrivateLink",
     "AWS Resource Access Manager (RAM)",
+    "AWS Resource Explorer",
     "AWS Resource Groups",
     "AWS Secrets Manager",
     "AWS Security Hub",
@@ -112,6 +113,7 @@
     "Amazon Managed Service for Prometheus",
     "Amazon Transcribe",
     "Amazon Verified Permissions",
+    "AWS CodeCommit",
     "AWS Elastic Disaster Recovery (DRS)",
     "AWS End User Messaging"
   ]
