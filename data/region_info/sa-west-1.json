@@ -1,5 +1,5 @@
 {
-  "count": 75,
+  "count": 77,
   "serviceNames": [
     "Amazon API Gateway",
     "Amazon Application Recovery Controller",
@@ -52,6 +52,7 @@
     "AWS Database Migration Service (AWS DMS)",
     "AWS DataSync",
     "AWS Direct Connect",
+    "AWS Global Accelerator",
     "AWS Identity and Access Management (IAM)",
     "AWS Identity and Access Management (IAM) Access Analyzer",
     "AWS Key Management Service (KMS)",
@@ -75,6 +76,7 @@
     "NAT Gateway",
     "Route 53 Resolver Endpoints",
     "Route53 EC2 DNS",
-    "Service Quotas"
+    "Service Quotas",
+    "AWS Elastic Disaster Recovery (DRS)"
   ]
 }
